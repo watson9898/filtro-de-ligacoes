@@ -1,0 +1,31 @@
+FILTRO DE LIGAÇÕES — bloqueia ligações de números que não estão na agenda
+=========================================================================
+
+FiltroDeLigacoes.apk -> instalador para Android 10 ou mais novo (versão 1.1)
+codigo-fonte\        -> projeto completo (Kotlin + Jetpack Compose)
+
+Como funciona
+- Botão liga/desliga. Ligado: só contatos salvos conseguem ligar; os outros são
+  recusados sem tocar e aparecem no histórico do app e do telefone.
+- Número oculto/privado também é bloqueado.
+- Ligou 2 vezes, deixa passar: se o mesmo número ligar de novo em até 3 minutos,
+  a segunda ligação toca (pode ser emergência). Dá para desligar no app.
+- Números liberados: médico, farmácia, banco... podem ligar sem estar na agenda.
+  Adicione digitando ou tocando em "Liberar" no histórico.
+- Botão na barra rápida: puxe a barra de notificações, toque no lápis/editar e
+  arraste "Filtro de ligações" para os botões. Liga/desliga sem abrir o app.
+- Suas ligações para qualquer número e chamadas de WhatsApp não são afetadas.
+- Não fica rodando: o Android chama o app só quando chega uma ligação (bateria ~zero).
+- Sem internet, sem anúncios. Nenhum dado sai do celular.
+
+Instalar em outro Android
+1. Copie o FiltroDeLigacoes.apk para o celular e toque nele (permita "fonte desconhecida").
+2. Abra o app, toque no botão, permita Contatos e escolha "Filtro de Ligações" como
+   app de identificador de chamadas e spam.
+3. Em Xiaomi/POCO: Informações do app -> Economia de bateria -> Sem restrições.
+
+Gerar o APK de novo (no PC)
+  cd codigo-fonte
+  gradlew.bat assembleRelease
+  -> app\build\outputs\apk\release\app-release.apk
+  (precisa de JDK 17+ e Android SDK; o caminho do SDK está em local.properties)
