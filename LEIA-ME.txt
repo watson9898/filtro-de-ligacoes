@@ -1,8 +1,9 @@
 FILTRO DE LIGAÇÕES — bloqueia ligações de números que não estão na agenda
 =========================================================================
 
-FiltroDeLigacoes.apk -> instalador para Android 10 ou mais novo (versão 1.1)
-codigo-fonte\        -> projeto completo (Kotlin + Jetpack Compose)
+Instalador (APK): página Releases deste repositório no GitHub, arquivo
+  FiltroDeLigacoes-<versão>.apk (Android 10 ou mais novo). Versão atual: 1.1.
+Código-fonte: este repositório (Kotlin + Jetpack Compose).
 
 Como funciona
 - Botão liga/desliga. Ligado: só contatos salvos conseguem ligar; os outros são
@@ -19,13 +20,13 @@ Como funciona
 - Sem internet, sem anúncios. Nenhum dado sai do celular.
 
 Instalar em outro Android
-1. Copie o FiltroDeLigacoes.apk para o celular e toque nele (permita "fonte desconhecida").
+1. Baixe o FiltroDeLigacoes-1.1.apk da página Releases no celular e toque nele
+   (permita "fonte desconhecida"). Para atualizar, instale a versão nova por cima.
 2. Abra o app, toque no botão, permita Contatos e escolha "Filtro de Ligações" como
    app de identificador de chamadas e spam.
 3. Em Xiaomi/POCO: Informações do app -> Economia de bateria -> Sem restrições.
 
 Gerar o APK de novo (no PC)
-  cd codigo-fonte
   gradlew.bat assembleRelease
   -> app\build\outputs\apk\release\app-release.apk
   (precisa de JDK 17+ e Android SDK; o caminho do SDK está em local.properties)
