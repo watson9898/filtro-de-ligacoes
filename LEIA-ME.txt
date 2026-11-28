@@ -2,7 +2,7 @@ FILTRO DE LIGAÇÕES — bloqueia ligações de números que não estão na agen
 =========================================================================
 
 Instalador (APK): página Releases deste repositório no GitHub, arquivo
-  FiltroDeLigacoes-<versão>.apk (Android 10 ou mais novo). Versão atual: 1.1.
+  FiltroDeLigacoes_v<versão>.apk (Android 10 ou mais novo). Versão atual: 1.1.
 Código-fonte: este repositório (Kotlin + Jetpack Compose).
 
 Como funciona
@@ -20,7 +20,7 @@ Como funciona
 - Sem internet, sem anúncios. Nenhum dado sai do celular.
 
 Instalar em outro Android
-1. Baixe o FiltroDeLigacoes-1.1.apk da página Releases no celular e toque nele
+1. Baixe o FiltroDeLigacoes_v1.1.apk da página Releases no celular e toque nele
    (permita "fonte desconhecida"). Para atualizar, instale a versão nova por cima.
 2. Abra o app, toque no botão, permita Contatos e escolha "Filtro de Ligações" como
    app de identificador de chamadas e spam.
